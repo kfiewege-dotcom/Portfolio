@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Work</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h1>My Work</h1>
+    <p><a href="index.html">Back to About Me</a></p>
+
+    <div class="my-work">
+      <div class="work-card">
+        <h2>Generative Art: Radial Color Loops</h2>
+        <img src="p5-art.png" 
+  
+        <p>
+          <img src="Screenshot 2026-12-12 at 6.38.57 PM.png" alt="Screenshot 2026-12-12 at 6.38.57 PM.png">
+          <a href="https://editor.p5js.org/kfiewege/sketches/plCGKqghS" target="_blank" rel="noopener noreferrer">
+            Open Generative Art in a new tab
+          </a>
+        </p>
+        <p>
+          This sketch uses a loop and translate to put shapes around the center circle. I wanted to experiment how little changes can change the entire visual appearance of the image. I enjoyed seeing how simple code could make an image.
+        </p>
+      </div>
+
+      <div class="work-card">
+        <h2>Strudel Song</h2>
+<img src="Screenshot 2026-12-12 at 6.58.55 PM.png" alt="Screenshot 2026-12-12 at 6.58.55 PM.png">
+        <p>
+          <a href="https://strudel.cc/#Ly8gUHJlYmFrZSBzY3JpcHQKLy8KLy8gVGhpcyBpcyBjb2RlIHRoYXQgaXMgbG9hZGVkIGJlZm9yZSB5b3VyIHBhdHRlcm4gaXMgcnVuLgovLyBZb3UgY2FuIHVzZSBpdCB0byBkZWZpbmUgY3VzdG9tIGZ1bmN0aW9ucyB0byB1c2UgaW4gYW55IHBhdHRlcm4uCi8vIAovLyBUaGlzIGlzIGFuIGluaXRpYWwgZXhhbXBsZSBzY3JpcHQuIFlvdSBjYW4gZWRpdCBpdCB0byBhZGQgCi8vIHlvdXIgb3duIGZ1bnRpb25zLgovLwovLyBUbyB1c2UgYSBzY3JpcHQgc2hhcmVkIGJ5IHNvbWUgb3RoZXIgdXNlciB5b3UgY2FuIHVzZQovLyB0aGUgaW1wb3J0LWJ1dHRvbiBvciBwYXN0ZSB0aGUgc2NyaXB0IGluIHRoaXMgZWRpdG9yLgoKY29uc3QgcmF0Y2hldCA9IHJlZ2lzdGVyKCdyYXRjaGV0JywgKHBhdCkgPT4gcGF0LnNvbWV0aW1lcyhwbHkoMikpKQoKc3RhY2soCiAgcygiYmQgaGggc2QgaGgiKS5nYWluKDAuOCksCiAgcygiaGgqOCIpLmdhaW4oMC4yNSksCiAgbm90ZSgiYzMgfiBlYjMgZzMgfiBiYjMgZzMgZWIzIikuc291bmQoInBpYW5vIikuc2xvdygyKQop" target="_blank" rel="noopener noreferrer">
+            Open Strudel song in a new tab
+          </a>
+        </p>
+        <p>
+          This track stacks fast hi-hats and slow piano melody using the stack function. Adjusting note spacing and volume levels shows me how much a small difference in the code can make in the final outcome.
+        </p>
+      </div>
+
+      <div class="work-card">
+        <h2>R Data Visualizations</h2>
+
+        <h3>Chart 1: Number of episodes vs. rating</h3>
+<img src="Screenshot 2026-11-20 at 1.39.10 PM.png" alt="Screenshot 2026-11-20 at 1.39.10 PM.png">
+        <p>
+          This chart shows how episode ratings are distributed across The Office. The highest peak is around 8.0 whith around 40 episodes.
+        </p>
+
+        <h3>Chart 2: Ratings over episode order</h3>
+<img src="Screenshot 2026-11-20 at 1.39.21 PM.png" alt="Screenshot 2026-11-20 at 1.39.21 PM.png">
+        <p>
+          This scatter plot and trend line tracks the ratings during the run of The Office. It stays around 7.5-9.0 majority of the time.
+        </p>
+
+        <h3>Chart 3: Mentions in The Office</h3>
+<img src="Screenshot 2026-11-20 at 1.40.22 PM.png" alt="Screenshot 2026-11-20 at 1.40.22 PM.png">
+        <p>
+          This chart shows how often main characters are mentioned. Micheal leads by far. 
+        </p>
+      </div>
+    </div>
+
+    <section class="reflection">
+      <h2>Semester Reflection</h2>
+      <p>
+        Building this portfolio brought together creative coding, data visualization, and web fundamentals in a way that felt practical and connected. Working with p5.js and Strudel showed me how small algorithmic rules can shape visual patterns and musical rhythms, while R helped me turn raw numbers into clear stories backed by evidence. As an Informatics student minoring in data science and business, I want to keep combining technical analysis with clear communication so people can actually understand and use what the data shows.
+      </p>
+    </section>
+  </body>
+</html>

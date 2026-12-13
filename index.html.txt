@@ -1,0 +1,44 @@
+<html>
+  <head>
+    <title>About me</title>
+  </head>
+  <body>
+    <H1>Get to know me!</H1>
+    <H2>
+      My name is Kendall
+    </H2>
+    <h1>My Semester Work</h1>
+    <nav>
+      <a href="work.html">My Work</a>
+    <p>
+      I am a student at Indiana University studying Informatics with a minor in data science and business.
+      I am from Toldeo, Ohio, and have lived there my whole life.
+     <p> Here are places in <a href="https://www.touristsecrets.com/destinations/united-states/ohio/30-must-visit-places-in-toledo/">Toledo, Ohio</a>.</p>
+      I love to hang out with my friends and travel. 
+      I have four siblings as well as a dog and a cat.
+    </p>
+    <h4>Places I have been:</h4>
+    <ul>
+      <li>London, England</li>
+      <li>LA, California</li>
+      <li>San Antonio, Texas</li>
+      <li>NYC, New York</li>
+      <li>Chicago, Illinois</li>
+    </ul>
+    <h4>Top 3 places I want to go:</h4>
+    <ol>
+      <li>Paris, France</li>
+      <li>Rome, Italy</li>
+      <li>Tokoyo, Japan</li>
+    </ol>
+    
+    <details>
+      <summary>
+        A fun fact about me
+      </summary>
+      <p>
+        I have been to 42 states in the United States, and I am trying to hit all 50 before I am 25!
+      </p>
+    </details>
+  
+</html>
